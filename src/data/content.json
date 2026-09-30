@@ -1,0 +1,73 @@
+{
+  "_nota": "Contenido editable del sitio. Lo que está marcado como ejemplo o placeholder se reemplaza desde /admin.",
+  "estudio": {
+    "nombre": "Meridiano 64",
+    "firma": "Desarrollos con identidad.",
+    "zona": "Manantiales y La Calera, Córdoba",
+    "telefono": "+54 9 351 000-0000",
+    "whatsapp": "5493510000000",
+    "email": "hola@meridiano64.com.ar",
+    "direccion": "Córdoba, Argentina",
+    "horario": "Lunes a viernes de 9 a 18 h",
+    "instagram": "https://www.instagram.com/meridiano.64/",
+    "coordenadas": "31°28'22.7\"S 64°16'01.9\"W",
+    "placeholder": true
+  },
+  "hero": {
+    "titulo": "Desarrollos con identidad.",
+    "bajada": "Diseñamos y construimos dúplex y casas en el sur de Córdoba, del primer trazo a la entrega de llaves.",
+    "cta": "Poné el primer ladrillo",
+    "cta_secundario": "Ver obras"
+  },
+  "manifiesto": "Somos Meridiano 64. Entendemos la arquitectura como un oficio: escuchar, medir, dibujar y construir bien. Cada desarrollo empieza en una conversación y termina en un lugar donde se vive mejor.",
+  "proceso": [
+    { "id": "cimientos", "titulo": "Escuchamos", "texto": "Relevamos el terreno, lo que necesitás y el presupuesto real antes de trazar una línea." },
+    { "id": "muros", "titulo": "Proyectamos", "texto": "Anteproyecto, imágenes y documentación completa para aprobar en municipalidad." },
+    { "id": "techo", "titulo": "Construimos", "texto": "Obra propia, con visitas y reportes semanales para que sepas en qué etapa está." },
+    { "id": "aberturas", "titulo": "Entregamos", "texto": "Llaves en mano y acompañamiento durante el primer año de vida en la casa." }
+  ],
+  "obras": [
+    { "id": "terrazas", "nombre": "Terrazas Homes L9", "zona": "Manantiales", "anio": 2026, "coord": "31°28'22.7\"S 64°16'01.9\"W", "tipologia": "Dúplex de 3 dormitorios", "m2": 142, "unidades": 2, "estado": "Entregada", "foto": "obra-terrazas", "resumen": "Volumen blanco en voladizo con celosía de madera y cochera cubierta.", "ejemplo": true },
+    { "id": "colinas", "nombre": "Colinas Homes", "zona": "Manantiales", "anio": 2025, "coord": "31°28'39.9\"S 64°15'58.6\"W", "tipologia": "Dúplex de 2 dormitorios", "m2": 118, "unidades": 4, "estado": "Entregada", "foto": "obra-colinas", "resumen": "Ladrillo visto y revoque blanco, patio propio en cada unidad.", "ejemplo": true },
+    { "id": "solares", "nombre": "Solares Homes", "zona": "Manantiales", "anio": 2024, "coord": "31°28'39.9\"S 64°15'47.2\"W", "tipologia": "Casa de 3 dormitorios", "m2": 156, "unidades": 3, "estado": "Entregada", "foto": "obra-solares", "resumen": "Dos plantas con galería al jardín y aleros profundos.", "ejemplo": true },
+    { "id": "nativa", "nombre": "Nativa Homes", "zona": "La Calera", "anio": 2024, "coord": "31°21'49.5\"S 64°20'42.4\"W", "tipologia": "Casa de 2 dormitorios", "m2": 124, "unidades": 2, "estado": "Entregada", "foto": "obra-nativa", "resumen": "Madera y piedra al pie de las sierras, planta abierta.", "ejemplo": true },
+    { "id": "quebrada", "nombre": "Quebrada Homes", "zona": "Manantiales", "anio": 2023, "coord": "31°28'04.3\"S 64°16'32.3\"W", "tipologia": "Dúplex de 2 dormitorios", "m2": 110, "unidades": 4, "estado": "Entregada", "foto": "obra-quebrada", "resumen": "Fachada simple de grandes aberturas y carpintería oscura.", "ejemplo": true },
+    { "id": "solares-ch", "nombre": "Solares Ch. Homes", "zona": "Manantiales", "anio": 2022, "coord": "31°28'53.0\"S 64°15'37.3\"W", "tipologia": "Dúplex de 3 dormitorios", "m2": 135, "unidades": 2, "estado": "Entregada", "foto": "obra-solares-ch", "resumen": "El primer desarrollo del estudio: hormigón, pérgola metálica y ladrillo.", "ejemplo": true }
+  ],
+  "en_obra": {
+    "nombre": "Dúplex en Rincones de Manantiales",
+    "texto": "Con las fundaciones listas, comenzamos el levantamiento de los muros portantes. Unidades en planta baja.",
+    "etapas": ["Fundaciones", "Muros portantes", "Losa y cubierta", "Terminaciones"],
+    "etapa_actual": 1,
+    "entrega": "Primer semestre 2027",
+    "unidades_disponibles": 3,
+    "placeholder": true
+  },
+  "servicios": [
+    { "titulo": "Unidades en venta", "texto": "Dúplex terminados o en pozo, con plan de pagos durante la obra." },
+    { "titulo": "Desarrollo y construcción", "texto": "Proyecto, documentación y obra propia de principio a fin." },
+    { "titulo": "Casas a medida", "texto": "Tu terreno, tu programa y nuestra forma de construir." }
+  ],
+  "preguntas": [
+    { "q": "¿Puedo comprar en pozo?", "a": "Sí. Cada desarrollo abre la venta desde las fundaciones, con cuotas en pesos ajustadas por índice de la construcción." },
+    { "q": "¿Cuánto tarda un dúplex?", "a": "Entre 12 y 16 meses desde el inicio de obra, según el desarrollo y el clima." },
+    { "q": "¿Trabajan fuera de Manantiales?", "a": "Sí, en Córdoba capital y Gran Córdoba. Ya tenemos obra en La Calera." },
+    { "q": "¿Se encargan de los planos municipales?", "a": "Sí. Documentación, aprobación municipal y final de obra están incluidos." }
+  ],
+  "numeros": [
+    { "valor": 6, "sufijo": "", "texto": "desarrollos entregados" },
+    { "valor": 17, "sufijo": "", "texto": "unidades construidas", "ejemplo": true },
+    { "valor": 2022, "sufijo": "", "texto": "primera obra entregada", "anio": true }
+  ],
+  "testimonios": [
+    { "nombre": "Florencia Bustos y Martín Oliva", "rol": "Compraron en Solares Homes", "texto": "Compramos en pozo y cada semana nos llegaban fotos de la obra. Nos mudamos en la fecha que nos habían dicho.", "obra": "obra-solares", "ejemplo": true },
+    { "nombre": "Gonzalo Ferreyra", "rol": "Inversor en Colinas Homes", "texto": "Compré dos unidades para alquilar. La terminación del ladrillo visto es lo primero que comentan los inquilinos.", "obra": "obra-colinas", "ejemplo": true },
+    { "nombre": "Carolina Pereyra", "rol": "Vive en Nativa Homes, La Calera", "texto": "Queríamos estar cerca de las sierras sin resignar calidad. La luz de la tarde en el living nos convenció.", "obra": "obra-nativa", "ejemplo": true },
+    { "nombre": "Lucía y Tomás Gigena", "rol": "Primera casa en Quebrada Homes", "texto": "Nos explicaron cada plano sin apuro y lo que firmamos es lo que nos entregaron.", "obra": "obra-quebrada", "ejemplo": true }
+  ],
+  "seo": {
+    "titulo": "Meridiano 64 · Dúplex y casas en Córdoba",
+    "descripcion": "Meridiano 64 desarrolla y construye dúplex y casas en Manantiales y La Calera, Córdoba. Mirá las obras y las unidades disponibles.",
+    "url": "https://meridiano64.com.ar"
+  }
+}

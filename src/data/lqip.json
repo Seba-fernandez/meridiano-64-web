@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "ratio": 1.4997,
+    "src": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYABAAPu1mqk4ppaOiMAgBMB2JYgCdIIjCaiFTyRbvF6wQAPxcALH85R3x98a2Nd2dX0Fk4pwv30yItbnUyBOXup4coYQJL4PP702BjIDXx+vkZHGTYAAA"
+  },
+  "obra-terrazas": {
+    "ratio": 1.3333,
+    "src": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoYABIAPu1orE8ppiQiMBgIATAdiWMAtRtkAYF9JOCj7euZcLCAAM2Td0NbITWAfE16VybKq0+MrneSQycHYIV5q4cL0TYHzcHVroL83KOr1XSnxxbm3AAAAAA="
+  },
+  "obra-colinas": {
+    "ratio": 0.663,
+    "src": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACwBQCdASoYACQAPuFipU2opiOpNVv4ASAcCWUAw3AhXtAN4ZzsoGeejXAQGw2zPDyKp31xSwAA/ucm/HydhrTCn0VjuC186SV7Vp/VZjvhhQgpdF3xFA5Z7zKEgVVpR3tDkzZS47yXiIrtcui4N75CoPOmvoYZDGWXboombsdvmFlsuDwAAA=="
+  },
+  "obra-solares": {
+    "ratio": 1.7778,
+    "src": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACwAwCdASoYAA4APu1kq04ppaQiMAgBMB2JYgCdAA3sFpQmL3YngAD+luB9Jf+4+OJ8ZWHVQZaMo8ISFzq7cJJ6L2DRTtS2PLHClrQtWmLJsPBLvQ9v1KdR40P+kAbdcks0CbxCcAAAAA=="
+  },
+  "obra-nativa": {
+    "ratio": 2.3336,
+    "src": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQBACdASoYAAoAPu1kqU4ppaOiMAgBMB2JZACdMoAC+8RkQQhPVc5NAADx3Zi56q5/39u6YfVoG7RsnlghErXWEEcLOV0pZ2aZy/bVXisILWjb1aoAAA=="
+  },
+  "obra-quebrada": {
+    "ratio": 1,
+    "src": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABwBQCdASoYABgAPuVgpk2pJaOiN/VYASAciWcAz6AQ48NkHtq25nrqdzWx5oaTyCMY16kAAP38Gu5CrLs65hdETFGqslesqHYSzqtIb3almoO1LXtmUx4FmM+2RZf70f8yUI9FHN0oAA=="
+  },
+  "obra-solares-ch": {
+    "ratio": 0.751,
+    "src": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwBACdASoYACAAPulgpE2pJaMiMAwBIB0JZgC06Ao+RUuKnWjgby7a98EYH7CgssAA7ShFPav9Jdxqv49jP+XC8BpCrz/I53g6h8RdPZENrpaCshVab0s4TdXRPLLkqmU71kawo9o2EhynchRsn79Ff7aqtnMQscgjCW08TQ5iVg2SjfwDZKZHiE815LSSkKxWYGvtUCVCE/OoIAA="
+  },
+  "en-obra": {
+    "ratio": 0.6667,
+    "src": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBgCdASoYACQAPu1srE8ppiQiKrgMATAdiUAXYAFmr/qpsEVkDvy6xM9VbMa5KLZygMMi1HyowjEAAP2nupY109d0ckMR+po0DwDZRfLwlSCmnpcXIFHjzkA6B6jCc5Nr+xG5Q7Dp67kOpPxKJ5rpbaG2pNpoO1VWZTAwr/UuZC6HQ+9dsu9Ov2HwIIksJKo50WxVZRXhHPgA"
+  },
+  "estudio-maqueta": {
+    "ratio": 0.6667,
+    "src": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBQCdASoYACQAPu1mqU2ppaQiKq35MB2JZQC+SBFAWZKaGlcII6aSiEhIvyWQ4BKlzigA/uw/RxK5sVEYsjnDN1i5KGwcNb6p+EO7DBX9Z46qW3AQm4obBx6BRI4Vpwf1BnzKWTevMevuXnYU0XoH9Gy09FbwAR3wAA=="
+  },
+  "detalle-ladrillo": {
+    "ratio": 1.4997,
+    "src": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQBACdASoYABAAPu1kqU2ppaQiMAgBMB2JaACdMoJYAAhsrWn6j4kkVJceQbbBAAD1U9ZxO8yfsIgRmnYxurHSF+XAUBy4nZNVr6XhHLdzyJQI5h+O4YFg9x8Qe5QPXYbg27CcmLqCvhe8/wAAAA=="
+  },
+  "interior": {
+    "ratio": 1.4997,
+    "src": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoYABAAPu1orU6ppiSiMAgBMB2JZQAAUnDR429Iqiq5AADNwEo6VVUw6bE3UlRPL+2yHptcnbD3qKIc/13e6zpSAGyOsr2dyW5l8TfdsoBJAAAA"
+  }
+}

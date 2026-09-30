@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel · Meridiano 64</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/admin/admin.js"></script>
+</head>
+<body>
+  <header class="adm-top">
+    <a class="adm-brand" href="/">Meridiano 64 <span>Panel</span></a>
+    <div class="adm-acciones">
+      <a class="adm-btn" href="/?preview=1" target="_blank" rel="noopener">Vista previa</a>
+      <button class="adm-btn adm-primario" type="button" data-guardar>Guardar cambios</button>
+    </div>
+  </header>
+  <p class="adm-modo" data-modo></p>
+  <div class="adm-login" data-login hidden>
+    <h1>Ingresar</h1>
+    <p>Te mandamos un link de acceso al mail del estudio.</p>
+    <form data-login-form><label for="l-mail">Mail</label><input id="l-mail" type="email" required autocomplete="email"><button class="adm-btn adm-primario">Enviar link</button><p data-login-estado role="status"></p></form>
+  </div>
+  <div class="adm-layout" data-app hidden>
+    <nav class="adm-tabs" aria-label="Secciones del sitio" data-tabs></nav>
+    <main class="adm-main" data-editor></main>
+  </div>
+  <footer class="adm-foot">
+    <button class="adm-btn" type="button" data-exportar>Exportar content.json</button>
+    <label class="adm-btn">Importar JSON<input type="file" accept="application/json" data-importar hidden></label>
+    <button class="adm-btn adm-peligro" type="button" data-restaurar>Volver al contenido original</button>
+  </footer>
+  <p class="adm-toast" role="status" aria-live="polite" data-toast></p>
+</body>
+</html>

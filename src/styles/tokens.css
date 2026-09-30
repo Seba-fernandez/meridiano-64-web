@@ -1,0 +1,44 @@
+/* ===== Tokens: color, tipografía, espacio =====
+   Paleta tomada del Instagram de Meridiano 64 (terracota + carbón).
+   Confirmar códigos exactos con el manual de marca. */
+:root {
+  --papel: #e7e6e1;       /* fondo general, gris papel frío (no crema) */
+  --papel-2: #dcdad4;     /* bandas alternas, mesa de dibujo */
+  --hoja: #f4f3ef;        /* notas, fichas */
+  --tinta: #1b1b1b;       /* texto y líneas */
+  --tinta-2: #4f4e4a;     /* texto secundario (6:1 sobre papel) */
+  --linea: rgb(27 27 27 / 0.2);
+  --terracota: #c4845a;   /* color de marca */
+  --terracota-txt: #8a4b27; /* terracota legible en texto chico sobre papel */
+  --carbon: #1b1b1b;      /* bloques oscuros de marca (rótulos, contacto) */
+  --carbon-2: #262624;
+  --sobre-carbon: #e7e3dc;
+  --sobre-carbon-2: #bfbab1;
+  --mortero: #77726b;
+
+  --f-sans: 'Archivo Variable', 'Archivo', system-ui, sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --gutter: clamp(16px, 4vw, 56px);
+  --max: 1440px;
+  --nav-h: 64px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --radio: 0px; /* sistema de esquinas: todo recto, como en obra */
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papel: #161615;
+    --papel-2: #1f1f1d;
+    --hoja: #262624;
+    --tinta: #e7e6e1;
+    --tinta-2: #aeaca5;
+    --linea: rgb(231 230 225 / 0.18);
+    --terracota-txt: #d69a72;
+    --carbon: #0e0e0d;
+    --carbon-2: #232321;
+    color-scheme: dark;
+  }
+}

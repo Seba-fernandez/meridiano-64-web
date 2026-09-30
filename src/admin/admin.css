@@ -1,0 +1,39 @@
+body { font-family: var(--f-sans); background: var(--papel); color: var(--tinta); margin: 0; line-height: 1.5; }
+.adm-top { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px clamp(16px, 3vw, 32px); background: var(--carbon); color: var(--sobre-carbon); }
+.adm-brand { color: var(--terracota); text-decoration: none; font-weight: 600; font-stretch: 112%; }
+.adm-brand span { color: var(--sobre-carbon-2); font-weight: 400; margin-left: 6px; }
+.adm-acciones { display: flex; gap: 8px; flex-wrap: wrap; }
+.adm-btn { display: inline-flex; align-items: center; min-height: 42px; padding: 0 16px; border: 1px solid currentColor; background: transparent; color: inherit; font: inherit; font-weight: 500; text-decoration: none; cursor: pointer; }
+.adm-primario { background: var(--terracota); color: #1b1b1b; border-color: var(--terracota); }
+.adm-peligro { color: #b3452c; }
+.adm-modo { margin: 0; padding: 10px clamp(16px, 3vw, 32px); background: var(--papel-2); font-size: 0.875rem; }
+.adm-layout { display: grid; gap: 24px; padding: 24px clamp(16px, 3vw, 32px); max-width: 1200px; margin: 0 auto; }
+@media (min-width: 900px) { .adm-layout { grid-template-columns: 220px 1fr; align-items: start; } .adm-tabs { position: sticky; top: 80px; } }
+.adm-tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+@media (min-width: 900px) { .adm-tabs { flex-direction: column; } }
+.adm-tabs button { text-align: left; padding: 10px 12px; border: 0; background: transparent; font: inherit; color: inherit; cursor: pointer; border-left: 2px solid transparent; }
+.adm-tabs button[aria-current='true'] { border-left-color: var(--terracota); background: var(--hoja); font-weight: 600; }
+.adm-main h1 { font-size: 1.75rem; font-weight: 500; font-stretch: 112%; margin: 0 0 20px; }
+.adm-campo { display: grid; gap: 6px; margin-bottom: 16px; }
+.adm-campo label { font-size: 0.875rem; font-weight: 500; }
+.adm-campo input:not([type='checkbox']), .adm-campo textarea, .adm-campo select { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #8f8c85; background: var(--hoja); color: var(--tinta); font: inherit; }
+.adm-campo input:focus-visible, .adm-campo textarea:focus-visible, .adm-campo select:focus-visible { outline: 2px solid var(--terracota); outline-offset: 1px; }
+.adm-campo small { color: var(--tinta-2); font-size: 0.8125rem; }
+.adm-check { grid-template-columns: auto 1fr; align-items: center; }
+.adm-thumb { width: 160px; aspect-ratio: 4 / 3; object-fit: cover; }
+fieldset { border: 1px solid var(--linea); padding: 16px; margin: 0; }
+legend { font-weight: 600; padding: 0 6px; }
+.adm-lista-t { font-weight: 600; margin: 8px 0; }
+.adm-lista-t span { color: var(--tinta-2); font-weight: 400; }
+.adm-item { background: var(--hoja); border: 1px solid var(--linea); padding: 14px 16px 2px; margin-bottom: 10px; }
+.adm-item-bar { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--linea); }
+.adm-item-bar button { min-width: 36px; min-height: 36px; border: 1px solid var(--linea); background: transparent; color: inherit; cursor: pointer; font: inherit; }
+.adm-item-bar button[data-a='del'] { color: #b3452c; padding: 0 10px; }
+.adm-foot { display: flex; flex-wrap: wrap; gap: 8px; padding: 24px clamp(16px, 3vw, 32px) 40px; max-width: 1200px; margin: 0 auto; }
+.adm-login { max-width: 420px; margin: 60px auto; padding: 0 16px; }
+.adm-login form { display: grid; gap: 10px; }
+.adm-login input { padding: 12px; border: 1px solid #8f8c85; font: inherit; }
+.adm-toast { position: fixed; bottom: 16px; left: 50%; transform: translate(-50%, 140%); background: var(--carbon); color: var(--sobre-carbon); padding: 12px 18px; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); max-width: calc(100vw - 32px); margin: 0; }
+.adm-toast.on { transform: translate(-50%, 0); }
+.adm-tabla { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.adm-tabla th, .adm-tabla td { text-align: left; padding: 8px; border-bottom: 1px solid var(--linea); vertical-align: top; }
