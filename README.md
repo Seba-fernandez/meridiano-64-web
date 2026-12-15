@@ -73,7 +73,7 @@ Performance 96 · Accesibilidad 100 · Buenas prácticas 100 · SEO 100 · CLS 0
 ## Panel administrador
 
 - **Sin configurar nada (modo local):** edita todo el contenido, lo guarda en el navegador, se ve con "Vista previa" y se publica con "Exportar content.json" (reemplazar `src/data/content.json` y volver a desplegar).
-- **Con Supabase:** copiar `.env.example` a `.env`, completar URL y anon key, correr `supabase/schema.sql`. El panel pide login por link mágico, guarda en la base, muestra las consultas del formulario y, si hay `VITE_DEPLOY_HOOK`, regenera el sitio en Vercel al guardar.
+- **Con Supabase:** copiar `.env.example` a `.env`, completar URL y anon key, correr `supabase/schema.sql`. El panel pide login por link mágico, guarda en la base, muestra las consultas del formulario y, si hay `DEPLOY_HOOK_URL` cargada en Vercel, regenera el sitio al guardar a través de `api/redeploy.js`, que primero verifica que quien guarda sea editor. La URL del hook nunca llega al navegador.
 
 ## Deploy en Vercel
 
