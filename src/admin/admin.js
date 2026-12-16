@@ -10,7 +10,6 @@ import original from '../data/content.json';
 
 const SB_URL = import.meta.env.VITE_SUPABASE_URL;
 const SB_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
-const HOOK = import.meta.env.VITE_DEPLOY_HOOK;
 const LS = 'meridiano:contenido';
 const conSupabase = Boolean(SB_URL && SB_KEY);
 const $ = (s, r = document) => r.querySelector(s);
@@ -56,8 +55,13 @@ async function guardar() {
       body: JSON.stringify({ id: 1, data: contenido, actualizado: new Date().toISOString() }),
     });
     if (!r.ok) throw new Error('No se pudo guardar en Supabase');
-    if (HOOK) await fetch(HOOK, { method: 'POST' });
-    toast(HOOK ? 'Guardado. El sitio se actualiza en un minuto.' : 'Guardado en Supabase.');
+    // El deploy hook vive en el servidor (api/redeploy.js), nunca en el navegador.
+    let regenera = false;
+    try {
+      const d = await fetch('/api/redeploy', { method: 'POST', headers: { Authorization: `Bearer ${token}` } });
+      regenera = d.ok;
+    } catch { /* sin función o sin red: se guardó igual */ }
+    toast(regenera ? 'Guardado. El sitio se actualiza en un minuto.' : 'Guardado en Supabase.');
   } else {
     toast('Guardado en este navegador. Abrí la vista previa o exportá el JSON para publicarlo.');
   }
